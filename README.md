@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on academic and personal projects on @alvascolllege.org<br><br>👯 I’m looking to collaborate on student and open-source projects<br><br>🤝 I’m looking for help with learning new technologies and improving my development skills<br><br>🌱 I’m currently learning Full-Stack Development, Java, Python, and Web Technologies<br><br>⚡ Fun fact: I’m passionate about sports, cultural events, and building creative tech projects.<br>
+🔭 I’m currently working on academic and personal projects <br><br>👯 I’m looking to collaborate on student and open-source projects<br><br>🤝 I’m looking for help with learning new technologies and improving my development skills<br><br>🌱 I’m currently learning Full-Stack Development, Java, Python, and Web Technologies<br><br>⚡ Fun fact: I’m passionate about sports, cultural events, and building creative tech projects.<br><br>📫 Reach out to me at: rashikeshkr@gmail.com
 
 
 ## 🌐 Socials:
